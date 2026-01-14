@@ -259,9 +259,9 @@ func runIndex() {
 	}
 
 	var (
-		iceCandidates  []map[string]string
-		iceMu          sync.Mutex
-		gatheringDone  = make(chan struct{})
+		iceCandidates []map[string]string
+		iceMu         sync.Mutex
+		gatheringDone = make(chan struct{})
 	)
 
 	pc.OnICECandidate(func(candidate *webrtc.ICECandidate) {

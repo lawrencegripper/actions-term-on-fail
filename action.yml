@@ -15,9 +15,9 @@ inputs:
     required: true
 
 runs:
-  using: "node20"
-  main: "client/dist/main.js"
-  post: "client/dist/post.js"
+  using: "node24"
+  main: "client-go/dist/main.js"
+  post: "client-go/dist/post.js"
   post-if: failure()
 
 branding:
