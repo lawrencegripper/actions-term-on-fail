@@ -9,7 +9,7 @@
     "check-dist": "npm run build && git diff --exit-code dist/ || (echo 'Error: dist/ folder is out of date. Run npm run build and commit the changes.' && exit 7)"
   },
   "dependencies": {
-    "@actions/core": "^2.0.2",
+    "@actions/core": "^3.0.0",
     "node-datachannel": "^0.31.0",
     "node-pty": "^1.0.0",
     "otpauth": "^9.0.0"
